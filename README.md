@@ -1,16 +1,19 @@
-# Hair Healthcare Chatbot
+# Healthcare Chatbot
 
-An AI-powered Hair Healthcare Chatbot that provides general information and guidance on common hair and scalp concerns through a simple chat interface.
+An AI-powered Healthcare Chatbot built using FastAPI and React. The chatbot provides general healthcare information by answering user queries related to common symptoms, diseases, medications, healthy lifestyle, and preventive care. It is designed to offer quick, informative, and user-friendly responses for educational purposes.
 
 ## Features
-- AI-powered chatbot
-- Answers hair care and scalp health questions
+
+- AI-powered healthcare assistant
+- Interactive chat interface
 - FastAPI backend
 - React frontend
-- User-friendly interface
+- Responsive and user-friendly UI
 - REST API integration
+- Easy to extend with new healthcare features
 
 ## Tech Stack
+
 - Python
 - FastAPI
 - React.js
@@ -20,15 +23,29 @@ An AI-powered Hair Healthcare Chatbot that provides general information and guid
 - Google Gemini API
 
 ## Project Structure
+
 ```
 healthcare-chatbot/
-│── backend/
-│── frontend/
+│
+├── backend/
+│   ├── main.py
+│   ├── chatbot.py
+│   ├── prompts.py
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── index.html
+│
+└── README.md
 ```
 
 ## Installation
 
 ### Backend
+
 ```bash
 cd backend
 pip install -r requirements.txt
@@ -36,14 +53,28 @@ uvicorn main:app --reload
 ```
 
 ### Frontend
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
 
-## Screenshots
-(Add screenshots of your chatbot here.)
+## Usage
+
+1. Start the FastAPI backend.
+2. Start the React frontend.
+3. Open the application in your browser.
+4. Ask healthcare-related questions and receive AI-generated responses.
+
+## Disclaimer
+
+This chatbot is intended for educational and informational purposes only. It does not replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ## Author
-Ayush Kumar
+
+**Ayush Kumar**
+
+B.Tech CSE (AI & ML) Student  
+Nextwave Institute of Advanced Technology
+
